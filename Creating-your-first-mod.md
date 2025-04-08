@@ -10,7 +10,7 @@ Then, what you will need to do is create a new folder inside of your project's d
 
 ![image](https://github.com/user-attachments/assets/b27f1b57-8d16-4e87-b96b-2bc30acc0ca5)
 
-Now, inside of the library folder, put the jarfile included in the latest release inside of it
+Now, inside of the library folder, put the jarfile included in the latest release inside of the modding jar
 
 ![image](https://github.com/user-attachments/assets/073d551c-1a4c-4cbe-92cd-8a912bf7bf66)
 
