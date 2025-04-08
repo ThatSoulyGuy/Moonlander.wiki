@@ -1,6 +1,6 @@
 Now that we have added an item, lets add a block!
 
-In order to do this, we must add another directory to our `texture` folder. There should be one called `src/main/resources/assets/<mod_registry_name>/texture/item`, and the new one should be called `src/main/resources/assets/<mod_registry_name>/texture/block`.
+In order to do this, we must add another directory to our `texture` folder. There should be one called `src/main/resources/assets/<your_mod_registry_name>/texture/item`, and the new one should be called `src/main/resources/assets/<your_mod_registry_name>/texture/block`.
 
 ![image](https://github.com/user-attachments/assets/1db296ce-b50c-4184-a3e3-bb2e890a5f0b)
 
