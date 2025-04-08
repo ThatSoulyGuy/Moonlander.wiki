@@ -1,3 +1,5 @@
+Welcome to beginning of your Moonlander modding journey! Lets begin.
+
 What you will first need to do is create a new project in your preferred programming IDE. I will be using IntelliJ IDEA through out this tutorial.
 
 First create a new Java **23** project
