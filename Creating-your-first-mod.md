@@ -111,6 +111,6 @@ Now go into Build -> Build Project
 
 ![image](https://github.com/user-attachments/assets/b8b520b6-cd3b-4d89-99ac-ada47152e531)
 
-And build the project. Take the resulting artifact (jar), and plop it down into the games mods folder (C:\Users\<your_username>\AppData\Roaming\Moonlander\mods). If it does not exist, create it.
+And build the project. Take the resulting artifact (jar), and plop it down into the game's mods folder (C:\Users\<your_username>\AppData\Roaming\Moonlander\mods). If it does not exist, create it.
 
-Congratulations! Your have made your first mod.
+Congratulations! Your have made your first mod. You may see debug statements in the console like 'Hello from preinit', 'Hello from init', etc.
