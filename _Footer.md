@@ -1,1 +1,0 @@
-Advance to _Creating your first project_
