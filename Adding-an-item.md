@@ -41,7 +41,7 @@ Once you have added your texture, inside of the `preInitialize` function inside 
         @Override
         public boolean isSmeltable()
         {
-            return false; //Weather or not this item can be smelted. If true, you must override getSmeltingResult.
+            return false; //Whether or not this item can be smelted. If true, you must override getSmeltingResult.
         }
     });
 
