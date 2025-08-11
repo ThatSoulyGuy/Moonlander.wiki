@@ -35,7 +35,7 @@ Once you have added your texture, inside of the `preInitialize` function inside 
         @Override
         public boolean isBlockItem()
         {
-            return false; //Weather or not this item is linked to a block. We will get more into that later. If true, you must override getAssociatedBlock.
+            return false; //Whether or not this item is linked to a block. We will get more into that later. If true, you must override getAssociatedBlock.
         }
 
         @Override
